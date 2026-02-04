@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* DeFi Dark Palette */
+  --color-primary: #00e5ff;
+  /* Neon Cyan */
+  --color-primary-hover: #00b8cc;
+  --color-primary-glow: rgba(0, 229, 255, 0.4);
+
+  --color-success: #00e676;
+  /* Neon Green */
+  --color-success-bg: rgba(0, 230, 118, 0.1);
+  --color-danger: #ff1744;
+  /* Neon Red */
+  --color-danger-bg: rgba(255, 23, 68, 0.1);
+  --color-warning: #ffea00;
+  /* Neon Yellow */
+
+  /* Dark Surface Colors */
+  --color-bg: #0b0c15;
+  /* Deep Space Black */
+  --color-surface: #151621;
+  /* Slightly Lighter Black */
+  --color-surface-hover: #1e2030;
+
+  /* Text */
+  --color-text-main: #ffffff;
+  --color-text-secondary: #a0a0b0;
+  --color-text-tertiary: #606070;
+
+  /* Borders & Dividers */
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  /* Shadows & Glows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 20px rgba(0, 229, 255, 0.15);
+  /* Primary Glow */
+
+  /* Layout */
+  --header-height: 70px;
+  --max-width: 1280px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg);
+  /* Deep Mesh Gradient */
+  background-image:
+    radial-gradient(circle at 15% 50%, rgba(41, 98, 255, 0.08), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(0, 229, 255, 0.08), transparent 25%);
+  background-attachment: fixed;
+  color: var(--color-text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+button {
+  font-family: 'Inter', inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Utilities */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Dark Glassmorphism */
+.glass {
+  background: rgba(21, 22, 33, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Custom Scrollbar for Dark Mode */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
